@@ -2,3 +2,4 @@
 
 - 2026-07-25: add opensea metadata fields
 - 2026-07-25: optimize tokenURI loop
+- 2026-07-28: configure hardhat network
