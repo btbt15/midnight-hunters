@@ -4,3 +4,4 @@
 - 2026-07-25: optimize tokenURI loop
 - 2026-07-28: configure hardhat network
 - 2026-07-28: clean up unused imports
+- 2026-07-29: improve error handling in deploy script
