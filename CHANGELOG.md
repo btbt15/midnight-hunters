@@ -6,3 +6,4 @@
 - 2026-07-28: clean up unused imports
 - 2026-07-29: improve error handling in deploy script
 - 2026-07-29: optimize tokenURI loop
+- 2026-08-17: reduce contract size
